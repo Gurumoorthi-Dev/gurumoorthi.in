@@ -939,8 +939,6 @@ section[id]{scroll-margin-top:70px}
 .contact-box .info a{color:var(--text-color)}
 .contact-box .info a:hover{color:var(--secondary-color)}
 .contact-box .primary-bg-btn,.contact-box .secondary-bg-btn{margin:4px 6px}
-#footer .credit{font-size:12px;margin:6px 0 0;color:var(--muted-text);text-align:center}
-#footer .credit a{color:var(--text-color);text-decoration:underline}
 .call-to-action{flex-wrap:wrap;gap:12px}
 .call-to-action .primary-bg-btn{margin-right:0!important}
 .call-to-action a{text-decoration:none}
