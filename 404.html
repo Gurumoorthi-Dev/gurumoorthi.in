@@ -1,25 +1,23 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Page not found — Gurumoorthi Chinnadurai</title>
-<meta name="robots" content="noindex">
-<link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/styles.css">
-<script>try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t}catch(e){}</script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Page not found — Gurumoorthi Chinnadurai</title>
+    <meta name="robots" content="noindex">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Rubik:300,400,500&amp;display=swap">
+    <link rel="stylesheet" href="/assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="/assets/css/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="/assets/css/style.css">
 </head>
-<body>
-<main class="notfound" id="main">
-  <div class="card notfound-card">
-    <span class="pill pill-yellow">ERROR // 404</span>
-    <h1 class="display">Page not <span class="blue">found.</span></h1>
-    <p class="lead">That URL doesn't exist on this site. It may have moved, or the link may be mistyped.</p>
-    <a class="btn btn-blue" href="/">Back to home <span aria-hidden="true">→</span></a>
-  </div>
-</main>
+<body data-bs-theme="dark">
+    <main class="container d-flex flex-column align-items-center justify-content-center text-center" style="min-height:100vh">
+        <h6><span class="btn btn-sm theme-button theme-text">ERROR // 404</span></h6>
+        <h1 class="section-heading" style="font-size:3rem">Page not found</h1>
+        <p class="muted-text mb-4">That URL doesn't exist on this site. It may have moved, or the link may be mistyped.</p>
+        <a href="/" class="btn primary-bg-btn"><i class="bi bi-house"></i> Back to home</a>
+    </main>
+    <script>try{if(localStorage.getItem('theme')==='light')document.body.setAttribute('data-bs-theme','light')}catch(e){}</script>
 </body>
 </html>

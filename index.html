@@ -1,255 +1,595 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Gurumoorthi Chinnadurai — Senior iOS &amp; macOS Engineer</title>
-<meta name="description" content="Gurumoorthi Chinnadurai is a Senior iOS &amp; macOS engineer in Bengaluru with 7+ years shipping Apple-platform software, including enterprise MDM agents running on 10,000+ devices. Swift, SwiftUI, Objective-C.">
-<link rel="canonical" href="https://gurumoorthi.in/">
-<meta name="theme-color" content="#f3f2ee">
-<meta name="author" content="Gurumoorthi Chinnadurai">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="Gurumoorthi Chinnadurai">
-<meta property="og:title" content="Gurumoorthi Chinnadurai — Senior iOS &amp; macOS Engineer">
-<meta property="og:description" content="Native iOS &amp; macOS apps. Enterprise-grade Swift. 7+ years shipping Apple-platform software, open to senior roles in Bengaluru or remote.">
-<meta property="og:url" content="https://gurumoorthi.in/">
-<meta property="og:locale" content="en_IN">
-<meta property="og:image" content="https://gurumoorthi.in/images/gurumoorthi-square.jpg">
-<meta property="og:image:width" content="400">
-<meta property="og:image:height" content="400">
-<meta property="og:image:alt" content="Portrait of Gurumoorthi Chinnadurai">
-<meta name="twitter:card" content="summary">
-<meta name="twitter:image" content="https://gurumoorthi.in/images/gurumoorthi-square.jpg">
-<meta name="twitter:title" content="Gurumoorthi Chinnadurai — Senior iOS &amp; macOS Engineer">
-<meta name="twitter:description" content="Native iOS &amp; macOS apps. Enterprise-grade Swift. Open to senior roles in Bengaluru or remote.">
-<link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&amp;family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/styles.css">
-<script>document.documentElement.classList.add("js");try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t}catch(e){}</script>
-<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Person","name":"Gurumoorthi Chinnadurai","jobTitle":"Senior iOS & macOS Engineer","url":"https://gurumoorthi.in/","image":"https://gurumoorthi.in/images/gurumoorthi-square.jpg","worksFor":{"@type":"Organization","name":"42Gears Mobility Systems","url":"https://www.42gears.com/"},"address":{"@type":"PostalAddress","addressLocality":"Bengaluru","addressCountry":"IN"},"sameAs":["https://www.linkedin.com/in/gurumoorthi-c","https://github.com/Gurumoorthi-Dev","https://leetcode.com/u/gurumoorthi-c/"]}
-</script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gurumoorthi Chinnadurai — Senior iOS &amp; macOS Engineer</title>
+    <meta name="description" content="Gurumoorthi Chinnadurai is a Senior iOS &amp; macOS engineer in Bengaluru with 7+ years on Apple platforms, building enterprise device-management agents that run on 10,000+ Macs and iPhones.">
+    <meta name="author" content="Gurumoorthi Chinnadurai">
+    <meta name="keywords" content="Gurumoorthi Chinnadurai, iOS Engineer, macOS Engineer, Swift, Objective-C, MDM, Bengaluru">
+    <link rel="canonical" href="https://gurumoorthi.in/">
+    <meta name="theme-color" content="#1a0733">
+
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Gurumoorthi Chinnadurai">
+    <meta property="og:title" content="Gurumoorthi Chinnadurai — Senior iOS &amp; macOS Engineer">
+    <meta property="og:description" content="Gurumoorthi Chinnadurai is a Senior iOS &amp; macOS engineer in Bengaluru with 7+ years on Apple platforms, building enterprise device-management agents that run on 10,000+ Macs and iPhones.">
+    <meta property="og:url" content="https://gurumoorthi.in/">
+    <meta property="og:image" content="https://gurumoorthi.in/images/gurumoorthi-square.jpg">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Gurumoorthi Chinnadurai — Senior iOS &amp; macOS Engineer">
+    <meta name="twitter:description" content="Gurumoorthi Chinnadurai is a Senior iOS &amp; macOS engineer in Bengaluru with 7+ years on Apple platforms, building enterprise device-management agents that run on 10,000+ Macs and iPhones.">
+    <meta name="twitter:image" content="https://gurumoorthi.in/images/gurumoorthi-square.jpg">
+
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Rubik:300,400,500&amp;display=swap">
+
+    <link rel="stylesheet" href="/assets/css/aos.css">
+    <link rel="stylesheet" href="/assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="/assets/css/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="/assets/css/style.css">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Gurumoorthi Chinnadurai",
+      "jobTitle": "Senior iOS & macOS Engineer",
+      "url": "https://gurumoorthi.in/",
+      "image": "https://gurumoorthi.in/images/gurumoorthi-square.jpg",
+      "worksFor": {"@type": "Organization", "name": "42Gears Mobility Systems"},
+      "address": {"@type": "PostalAddress", "addressLocality": "Bengaluru", "addressCountry": "IN"},
+      "sameAs": [
+        "https://www.linkedin.com/in/gurumoorthi-c",
+        "https://github.com/Gurumoorthi-Dev",
+        "https://leetcode.com/u/gurumoorthi-c/"
+      ]
+    }
+    </script>
 </head>
-<body>
-<a class="skip" href="#main">Skip to content</a>
 
-<header class="topbar">
-  <div class="wrap">
-    <a class="brand" href="#top" aria-label="Gurumoorthi C, home"><span class="logo" aria-hidden="true">GC</span><span class="full">Gurumoorthi C</span></a>
-    <nav class="nav" aria-label="Primary">
-      <div class="nav-links">
-        <a class="btn" href="#work">Work</a>
-        <a class="btn" href="#experience">Experience</a>
-        <a class="btn" href="#skills">Skills</a>
-        <a class="btn" href="#contact">Contact</a>
-      </div>
-      <a class="btn btn-yellow nav-resume" href="/Gurumoorthi_Chinnadurai_Resume.pdf" target="_blank" rel="noopener">Résumé (PDF)</a>
-      <button class="btn" id="theme-toggle" type="button" aria-label="Theme: system. Activate to change."><span class="theme-ico" aria-hidden="true"></span><span class="theme-label">System</span></button>
-    </nav>
-  </div>
-</header>
+<body data-bs-theme="dark" data-bs-spy="scroll" data-bs-target="#navbar">
 
-<main id="main">
-  <section class="hero" id="top">
-    <div class="wrap hero-grid">
-      <div class="hero-copy">
-        <p class="badge"><span class="dot" aria-hidden="true"></span>Open to senior iOS &amp; macOS roles · Bengaluru or remote</p>
-        <h1 class="display">Native iOS &amp; macOS apps.<br><span class="blue">Enterprise-grade Swift.</span></h1>
-        <p class="pill pill-yellow">Swift · SwiftUI · Objective-C</p>
-        <p class="intro">I'm Gurumoorthi, a Senior iOS &amp; macOS engineer with 7+ years shipping Apple-platform software. At 42Gears I build SureMDM device-management agents that run on 10,000+ enterprise devices — from a macOS login Authorization Plugin to Network Extension content filters. 7 apps I've worked on are live on the App Store.</p>
-        <ul class="pills" aria-label="Core skills">
-          <li class="pill">Swift</li><li class="pill">SwiftUI</li><li class="pill">UIKit</li><li class="pill">Objective-C</li><li class="pill">Core Data</li><li class="pill">Swift Concurrency</li><li class="pill">Network Extension</li><li class="pill">XPC</li>
-        </ul>
-        <ul class="stats" aria-label="Highlights">
-          <li class="card stat"><b>7+ yrs</b><span>shipping Apple-platform software</span></li>
-          <li class="card stat"><b>7 apps</b><span>live on the App Store</span></li>
-          <li class="card stat"><b>10,000+</b><span>enterprise devices running my agent code</span></li>
-          <li class="card stat"><b>40% fewer</b><span>concurrency crashes after async/await refactor</span></li>
-        </ul>
-        <div class="actions">
-          <a class="btn btn-blue" href="#work">View Selected Work <span aria-hidden="true">↓</span></a>
-          <a class="btn btn-yellow" href="mailto:moorthiguru786@gmail.com">Contact Me</a>
-          <a class="btn btn-yellow" href="/Gurumoorthi_Chinnadurai_Resume.pdf" target="_blank" rel="noopener">Résumé (PDF) ↗</a>
+    <div id="preloader"></div>
+
+    <header id="header">
+        <nav id="navbar" class="navbar navbar-expand-md">
+            <div class="container">
+                <a href="/" class="navbar-brand logo">
+                    <span>&lt;</span>
+                    <span class="logo-name">Gurumoorthi</span>
+                    <span>/&gt;</span>
+                </a>
+                <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasNavbar" aria-labelledby="offcanvasNavbarMenu">
+                    <div class="offcanvas-header">
+                        <a href="/" class="offcanvas-title navbar-brand logo" id="offcanvasNavbarMenu">
+                            <span>&lt;</span>
+                    <span class="logo-name">Gurumoorthi</span>
+                    <span>/&gt;</span>
+                        </a>
+                        <button type="button" class="navbar-toggler" data-bs-dismiss="offcanvas" aria-label="Close Navigation Menu"><i class="bi bi-x toggle-icon"></i></button>
+                    </div>
+                    <div class="offcanvas-body">
+                        <ul class="navbar-nav nav-underline justify-content-end flex-grow-1">
+                            <li class="nav-item" data-aos="fade-down" data-aos-delay="500" data-bs-dismiss="offcanvas"><a href="#hero" class="nav-link active" aria-current="page">Home</a></li>
+                            <li class="nav-item" data-aos="fade-down" data-aos-delay="600" data-bs-dismiss="offcanvas"><a href="#about" class="nav-link">About</a></li>
+                            <li class="nav-item" data-aos="fade-down" data-aos-delay="700" data-bs-dismiss="offcanvas"><a href="#skills" class="nav-link">Skills</a></li>
+                            <li class="nav-item" data-aos="fade-down" data-aos-delay="800" data-bs-dismiss="offcanvas"><a href="#projects" class="nav-link">Projects</a></li>
+                            <li class="nav-item" data-aos="fade-down" data-aos-delay="900" data-bs-dismiss="offcanvas"><a href="#experience" class="nav-link">Experience</a></li>
+                            <li class="nav-item" data-aos="fade-down" data-aos-delay="1000" data-bs-dismiss="offcanvas"><a href="#contact" class="nav-link">Contact</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <button class="btn border-0" id="switchTheme" aria-label="Toggle dark and light theme"><i class="bi bi-brightness-high-fill"></i></button>
+                <button class="navbar-toggler border-0" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar" aria-label="Toggle Navigation Menu"><i class="bi bi-list toggle-icon"></i></button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+    <section id="hero">
+        <div class="container">
+            <div class="row about-content">
+                <div class="col-lg-5 order-lg-2">
+                    <div class="hero-portrait">
+                        <div class="pic" data-aos="fade-up" data-aos-delay="600">
+                            <img src="/images/gurumoorthi-cutout.png" alt="Portrait of Gurumoorthi Chinnadurai" onerror="this.onerror=null;this.src='/images/gurumoorthi.jpg';this.classList.add('fallback')">
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-7 order-lg-1 hero-content">
+                    <span class="h3" data-aos="fade-up" data-aos-delay="0">Vanakkam, I'm</span>
+                    <h1 class="name" data-aos="fade-up" data-aos-delay="200">Gurumoorthi Chinnadurai</h1>
+                    <button type="button" class="btn btn-sm mt-3 mb-3 btn-showcase" data-aos="fade-up" data-aos-delay="400"><i class="bi bi-stars"></i> Senior iOS &amp; macOS Engineer</button>
+                    <p class="tagline mb-3" data-aos="fade-up" data-aos-delay="600">Started with Bluetooth gadgets and a single iPhone app in <span class="underline">2019</span>. Now building enterprise device-management agents that run on <span class="underline">10,000+</span> Macs and iPhones.</p>
+                    <div class="social-icons pb-2 pt-2 mb-2">
+                        <a href="https://github.com/Gurumoorthi-Dev" target="_blank" rel="noopener" class="github" aria-label="GitHub" data-aos="fade-up" data-aos-delay="620"><i class="bi bi-github"></i></a>
+                        <a href="https://www.linkedin.com/in/gurumoorthi-c" target="_blank" rel="noopener" class="linkedin" aria-label="LinkedIn" data-aos="fade-up" data-aos-delay="640"><i class="bi bi-linkedin"></i></a>
+                        <a href="https://leetcode.com/u/gurumoorthi-c/" target="_blank" rel="noopener" class="leetcode" aria-label="LeetCode" data-aos="fade-up" data-aos-delay="660"><i class="bi bi-code-square"></i></a>
+                        <a href="mailto:moorthiguru786@gmail.com" class="email" aria-label="Email" data-aos="fade-up" data-aos-delay="680"><i class="bi bi-envelope-fill"></i></a>
+                    </div>
+                    <div class="d-flex call-to-action">
+                        <a href="mailto:moorthiguru786@gmail.com?subject=iOS%20role%20opportunity" data-aos="fade-up" data-aos-delay="700"><button type="button" class="btn primary-bg-btn"><i class="bi bi-envelope"></i> Contact Me</button></a>
+                        <a href="/Gurumoorthi_Chinnadurai_Resume.pdf" data-aos="fade-up" data-aos-delay="800"><button type="button" class="btn btn-light secondary-bg-btn">View Résumé <i class="bi bi-arrow-up-right-circle"></i></button></a>
+                    </div>
+                </div>
+            </div>
         </div>
-      </div>
+    </section>
 
-      <aside class="card window" aria-label="Profile card">
-        <div class="window-bar">
-          <div class="tablist" role="tablist" aria-label="Profile views">
-            <button role="tab" id="tab-profile" aria-selected="true" aria-controls="panel-profile" type="button">Profile</button>
-            <button role="tab" id="tab-terminal" aria-selected="false" aria-controls="panel-terminal" tabindex="-1" type="button">Terminal</button>
-          </div>
-          <span class="badge" style="box-shadow:none;padding:8px 12px"><span class="dot" aria-hidden="true"></span>Active // Bengaluru</span>
+    <section id="things-i-love">
+        <div class="container">
+            <h6 class="text-center"><span class="btn btn-sm theme-button theme-text">Interests</span></h6>
+            <h2 class="section-heading text-center">Things I Love</h2>
+            <div class="row justify-content-center pt-3 gy-4">
+                <div class="col-lg-4 col-md-6" data-aos="fade-up">
+                    <div class="card"><div class="circle-container"><div class="circle"><i class="bi bi-hammer"></i></div></div>
+                        <div class="card-body"><p class="card-title">Building</p>
+                        <p class="card-text">Native apps in Swift and Objective-C for iPhone, iPad, Apple Watch and Mac — from UIKit and SwiftUI screens to Bluetooth hardware integrations.</p></div></div>
+                </div>
+                <div class="col-lg-4 col-md-6" data-aos="fade-up">
+                    <div class="card"><div class="circle-container"><div class="circle"><i class="bi bi-shield-lock"></i></div></div>
+                        <div class="card-body"><p class="card-title">Securing</p>
+                        <p class="card-text">Enterprise device management: macOS login Authorization Plugins, secure XPC, Network Extension content filters, and MSAL-based identity for managed devices.</p></div></div>
+                </div>
+                <div class="col-lg-4 col-md-6" data-aos="fade-up">
+                    <div class="card"><div class="circle-container"><div class="circle"><i class="bi bi-rocket-takeoff"></i></div></div>
+                        <div class="card-body"><p class="card-title">Shipping</p>
+                        <p class="card-text">Taking features to production for 10,000+ devices — profiling, fixing crashes, code reviews for 7+ developers, and making the next release better than the last.</p></div></div>
+                </div>
+            </div>
         </div>
-        <div class="panel" id="panel-profile" role="tabpanel" aria-labelledby="tab-profile">
-          <div class="profile">
-            <div class="avatar has-photo"><img src="/images/gurumoorthi.jpg" alt="Portrait of Gurumoorthi Chinnadurai" width="591" height="761" decoding="async" fetchpriority="high"><span class="pill"><span class="dot" aria-hidden="true"></span>BENGALURU, INDIA</span></div>
-            <h2 style="font-size:1.6rem">Gurumoorthi Chinnadurai</h2>
-            <p class="tag">Apps for enterprises. Agents for every device.</p>
-            <ul class="pills" aria-label="Focus areas"><li class="pill pill-sm">Swift</li><li class="pill pill-sm">SwiftUI</li><li class="pill pill-sm">macOS</li><li class="pill pill-sm">MDM</li></ul>
-            <div class="links"><a class="btn btn-sm" href="https://www.linkedin.com/in/gurumoorthi-c" target="_blank" rel="noopener">LinkedIn ↗</a><a class="btn btn-sm" href="https://github.com/Gurumoorthi-Dev" target="_blank" rel="noopener">GitHub ↗</a><a class="btn btn-sm" href="/Gurumoorthi_Chinnadurai_Resume.pdf" target="_blank" rel="noopener">Résumé ↗</a></div>
-          </div>
+    </section>
+
+    <section id="about">
+        <div class="container">
+            <h6 class="text-center"><span class="btn btn-sm theme-button theme-text">But who am I?</span></h6>
+            <h2 class="section-heading text-center">About Me</h2>
+            <div class="row justify-content-center align-items-center" data-aos="fade-down" data-aos-delay="200">
+                <div class="col-lg-5 about-portrait">
+                    <img src="/images/gurumoorthi.jpg" class="img-fluid pic" alt="Gurumoorthi Chinnadurai" width="600" height="600" loading="lazy">
+                </div>
+                <div class="col-lg-7">
+                    <div class="bio">
+                        <p>Hey there, I'm Gurumoorthi, a Senior iOS &amp; macOS engineer from Tamil Nadu, based in Bengaluru, with 7+ years on Apple platforms. At 42Gears Mobility Systems I build the SureMDM agents: OSLogin with a custom macOS Authorization Plugin, Network Fence with NEFilterControlProvider and NEFilterDataProvider, background tracking with the Location Push Service Extension, and a resumable Download Manager that cut transfer failures by 35%.</p>
+                        <p>Before that, at Tymtix Technologies, I built Bluetooth Low Energy apps like SensAiry — reading tire-pressure sensors over Core Bluetooth and iBeacon, with a home-screen widget and an Apple Watch app. I hold a B.E. in Electronics &amp; Communication Engineering from Government College of Engineering, Tirunelveli.</p>
+                        <p>I'm open to senior iOS &amp; macOS roles in Bengaluru, Chennai, Hyderabad, Pune or remote.</p>
+                    </div>
+                    <div class="stats">
+                        <div class="stat"><b>7+</b><span>years</span></div>
+                        <div class="stat"><b>7</b><span>App Store apps</span></div>
+                        <div class="stat"><b>10,000+</b><span>devices</span></div>
+                        <div class="stat"><b>2023</b><span>Zing Award</span></div>
+                    </div>
+                </div>
+            </div>
         </div>
-        <div class="panel" id="panel-terminal" role="tabpanel" aria-labelledby="tab-terminal" hidden>
-          <div class="term" id="term-body" aria-label="Terminal output"></div>
+    </section>
+
+    <section id="skills">
+        <div class="container">
+            <h6 class="text-center"><span class="btn btn-sm theme-button theme-text">What do I know?</span></h6>
+            <h2 class="section-heading text-center">Skills</h2>
+            <p class="text-center muted-text mt-3 mb-4">Here are some of the technologies that are part of my current stack:</p>
+            <div class="row justify-content-center row-cols-2 row-cols-md-3 row-cols-lg-6 mt-4 gy-4 skills-container" data-aos="fade-up" data-aos-delay="200">
+                <div class="col">
+                    <div class="skill">
+                        <img class="skill-image" src="/assets/images/skills/Swift.svg" alt="Swift" width="71" height="71" loading="lazy">
+                        <p class="skill-name">Swift</p>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="skill">
+                        <img class="skill-image" src="/assets/images/skills/ObjectiveC.svg" alt="Objective-C" width="71" height="71" loading="lazy">
+                        <p class="skill-name">Objective-C</p>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="skill">
+                        <img class="skill-image" src="/assets/images/skills/SwiftUI.svg" alt="SwiftUI" width="71" height="71" loading="lazy">
+                        <p class="skill-name">SwiftUI</p>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="skill">
+                        <img class="skill-image" src="/assets/images/skills/UIKit.svg" alt="UIKit" width="71" height="71" loading="lazy">
+                        <p class="skill-name">UIKit</p>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="skill">
+                        <img class="skill-image" src="/assets/images/skills/CoreData.svg" alt="Core Data" width="71" height="71" loading="lazy">
+                        <p class="skill-name">Core Data</p>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="skill">
+                        <img class="skill-image" src="/assets/images/skills/CoreBluetooth.svg" alt="Core Bluetooth" width="71" height="71" loading="lazy">
+                        <p class="skill-name">Core Bluetooth</p>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="skill">
+                        <img class="skill-image" src="/assets/images/skills/NetworkExtension.svg" alt="Network Extension" width="71" height="71" loading="lazy">
+                        <p class="skill-name">Network Extension</p>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="skill">
+                        <img class="skill-image" src="/assets/images/skills/XPC.svg" alt="XPC" width="71" height="71" loading="lazy">
+                        <p class="skill-name">XPC</p>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="skill">
+                        <img class="skill-image" src="/assets/images/skills/SwiftConcurrency.svg" alt="Swift Concurrency" width="71" height="71" loading="lazy">
+                        <p class="skill-name">Swift Concurrency</p>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="skill">
+                        <img class="skill-image" src="/assets/images/skills/Python.svg" alt="Python" width="71" height="71" loading="lazy">
+                        <p class="skill-name">Python</p>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="skill">
+                        <img class="skill-image" src="/assets/images/skills/JavaScript.svg" alt="JavaScript" width="71" height="71" loading="lazy">
+                        <p class="skill-name">JavaScript</p>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="skill">
+                        <img class="skill-image invert" src="/assets/images/skills/ThreeJS.svg" alt="Three.js" width="71" height="71" loading="lazy">
+                        <p class="skill-name">Three.js</p>
+                    </div>
+                </div>
+            </div>
         </div>
-      </aside>
-    </div>
-  </section>
+    </section>
 
-  <section id="work" aria-labelledby="work-h">
-    <div class="wrap">
-      <p class="eyebrow">Index 01 // Selected work</p>
-      <h2 class="h2" id="work-h">Enterprise agents &amp; Bluetooth apps</h2>
-      <div class="work-grid">
-      <article class="card project reveal feature">
-        <p class="status">Enterprise MDM agent · 10,000+ endpoints</p>
-        <h3>SureMDM Agent for macOS (42Gears)</h3>
-        <p class="desc">Device-management agent for enterprise Macs.</p>
-        <p class="detail">Built OSLogin with a custom macOS Authorization Plugin that replaces the system login with a WKWebView sign-in to the company's Identity Provider. Secure XPC between apps and extensions, LAPS, PKG/DMG install jobs with LaunchDaemon agents, Just-In-Time admin elevation, a status bar utility, and classic Remote Support.</p>
-        <ul class="pills" aria-label="Technologies"><li class="pill pill-sm">Authorization Plugin</li><li class="pill pill-sm">XPC</li><li class="pill pill-sm">LaunchDaemon</li><li class="pill pill-sm">LAPS</li><li class="pill pill-sm">Notarization</li></ul>
-        <div class="links"><a class="btn btn-sm btn-yellow" href="https://www.42gears.com/downloads-page/past-releases/?product=suremdm&amp;platform=macos" target="_blank" rel="noopener">Downloads ↗</a></div>
-      </article>
-      <article class="card project reveal">
-        <p class="status">Published on the App Store</p>
-        <h3>SureMDM Agent for iOS</h3>
-        <p class="desc">Device-management agent for enterprise iPhones and iPads.</p>
-        <p class="detail">Network Fence with NEFilterControlProvider and NEFilterDataProvider, background tracking with the Location Push Service Extension, geofencing, MSAL Shared Device Mode and Conditional Access, Core Data File Store, and a resumable Download Manager that cut transfer failures by 35%.</p>
-        <ul class="pills" aria-label="Technologies"><li class="pill pill-sm">Network Extension</li><li class="pill pill-sm">Core Location</li><li class="pill pill-sm">MSAL</li><li class="pill pill-sm">Core Data</li></ul>
-        <div class="links"><a class="btn btn-sm btn-yellow" href="https://apps.apple.com/in/app/suremdm-agent/id1147597377" target="_blank" rel="noopener">App Store ↗</a></div>
-      </article>
-      <article class="card project reveal">
-        <p class="status">App Store · 100+ admins</p>
-        <h3>SureFox Kiosk Browser</h3>
-        <p class="desc">A locked-down kiosk browser for managed devices.</p>
-        <p class="detail">Led the Private Browser feature in a WebKit kiosk browser that admins lock to approved sites by pushing profiles.</p>
-        <ul class="pills" aria-label="Technologies"><li class="pill pill-sm">WebKit</li><li class="pill pill-sm">MDM profiles</li><li class="pill pill-sm">Kiosk</li></ul>
-        <div class="links"><a class="btn btn-sm btn-yellow" href="https://apps.apple.com/in/app/surefox-kiosk-browser-lite/id670943898" target="_blank" rel="noopener">App Store ↗</a></div>
-      </article>
-      <article class="card project reveal">
-        <p class="status">App Store</p>
-        <h3>SureVideo Kiosk Video Looper</h3>
-        <p class="desc">Kiosk video playback for digital signage.</p>
-        <p class="detail">Kiosk Mode for continuous, scheduled video playback.</p>
-        <ul class="pills" aria-label="Technologies"><li class="pill pill-sm">AVFoundation</li><li class="pill pill-sm">Kiosk</li></ul>
-        <div class="links"><a class="btn btn-sm btn-yellow" href="https://apps.apple.com/in/app/surevideo-kiosk-video-looper/id838146218" target="_blank" rel="noopener">App Store ↗</a></div>
-      </article>
-      <article class="card project reveal">
-        <p class="status">App Store · iPhone + Apple Watch</p>
-        <h3>SensAiry — Bluetooth LE TPMS (Tymtix)</h3>
-        <p class="desc">Live tire pressure and temperature from BLE sensors.</p>
-        <p class="detail">Reads tire pressure and temperature sensors over Core Bluetooth and iBeacon, parses BLE packets in real time, with Bluetooth pairing, a home-screen widget and a watchOS app.</p>
-        <ul class="pills" aria-label="Technologies"><li class="pill pill-sm">Core Bluetooth</li><li class="pill pill-sm">iBeacon</li><li class="pill pill-sm">WidgetKit</li><li class="pill pill-sm">watchOS</li></ul>
-        <div class="links"><a class="btn btn-sm btn-yellow" href="https://apps.apple.com/in/app/sensairy-bluetooth-le-tpms/id1029444458" target="_blank" rel="noopener">App Store ↗</a></div>
-      </article>
-      <article class="card project reveal">
-        <p class="status">App Store</p>
-        <h3>Song Meter Configurator</h3>
-        <p class="desc">Configure field audio recorders from your phone.</p>
-        <p class="detail">BLE pairing and reading/writing recorder configuration over Bluetooth.</p>
-        <ul class="pills" aria-label="Technologies"><li class="pill pill-sm">Core Bluetooth</li></ul>
-        <div class="links"><a class="btn btn-sm btn-yellow" href="https://apps.apple.com/in/app/song-meter-configurator/id1459516313" target="_blank" rel="noopener">App Store ↗</a></div>
-      </article>
-      <article class="card project reveal">
-        <p class="status">App Store</p>
-        <h3>Song Meter Touch &amp; Echo Meter Touch</h3>
-        <p class="desc">Audio-recording apps for bird calls and bat echolocation.</p>
-        <p class="detail">Improvements and bug fixes for audio-recording apps that capture bird calls and bat echolocation.</p>
-        <ul class="pills" aria-label="Technologies"><li class="pill pill-sm">AVFoundation</li></ul>
-        <div class="links"><a class="btn btn-sm btn-yellow" href="https://apps.apple.com/in/app/song-meter-touch/id1660422957" target="_blank" rel="noopener">Song Meter Touch ↗</a><a class="btn btn-sm btn-yellow" href="https://apps.apple.com/in/app/echo-meter-touch-bat-detector/id693958125" target="_blank" rel="noopener">Echo Meter Touch ↗</a></div>
-      </article>
-      <article class="card project reveal">
-        <p class="status">Web · 3D</p>
-        <h3>Spazious</h3>
-        <p class="desc">Virtual hall planner in the browser.</p>
-        <p class="detail">Three.js virtual hall planner that places items using layout calculations.</p>
-        <ul class="pills" aria-label="Technologies"><li class="pill pill-sm">Three.js</li><li class="pill pill-sm">JavaScript</li></ul>
-        <div class="links"><a class="btn btn-sm btn-yellow" href="https://spazious.com/" target="_blank" rel="noopener">Visit site ↗</a></div>
-      </article>
-      </div>
-    </div>
-  </section>
-
-  <section id="experience" aria-labelledby="exp-h">
-    <div class="wrap">
-      <p class="eyebrow">Index 02 // Experience</p>
-      <h2 class="h2" id="exp-h">Where I've shipped</h2>
-      <div class="timeline">
-        <article class="card job reveal">
-          <div class="job-head">
-            <div><h3>42Gears Mobility Systems</h3><p class="role">Senior Software Engineer (iOS &amp; macOS)</p></div>
-            <p class="when">Sep 2022 – Present<small>Bengaluru</small></p>
-          </div>
-          <ul>
-            <li>Built <strong>OSLogin</strong>, a macOS Authorization Plugin that replaces the system login with an Identity Provider sign-in.</li>
-            <li>Shipped <strong>Network Fence</strong> and per-app data telemetry using NEFilterProvider and NEAppProxyProvider.</li>
-            <li>Built a resumable Download Manager that cut transfer failures by <strong>35%</strong> across 10,000+ endpoints.</li>
-            <li>Reworked Core Data telemetry storage, reducing lookup latency by <strong>50%</strong>.</li>
-            <li>Refactored to Swift Concurrency, cutting concurrency crashes by <strong>40%</strong>.</li>
-            <li>Built an internal diagnostics utility used by 20+ engineers and QA, and review code for 7+ developers.</li>
-          </ul>
-          <span class="award">★ Zing Award · Sep 2023</span>
-        </article>
-        <article class="card job reveal">
-          <div class="job-head">
-            <div><h3>Tymtix Technologies</h3><p class="role">iOS Developer</p></div>
-            <p class="when">May 2019 – Aug 2022<small>Bengaluru</small></p>
-          </div>
-          <ul>
-            <li>Built BLE hardware companion apps, including SensAiry and the Song Meter family.</li>
-            <li>Delivered a home-screen widget and a watchOS app.</li>
-            <li>Contributed Three.js web work for the Spazious hall planner.</li>
-          </ul>
-          <span class="award">★ All-Rounder Award · 2021</span>
-        </article>
-        <div class="card edu reveal">
-          <div><h3>B.E. Electronics &amp; Communication Engineering</h3><p>Government College of Engineering, Tirunelveli</p></div>
-          <p class="when">2015 – 2019</p>
+    <section id="tools">
+        <div class="container">
+            <h6 class="text-center"><span class="btn btn-sm theme-button theme-text">What do I use?</span></h6>
+            <h2 class="section-heading text-center">Tools</h2>
+            <p class="text-center muted-text mt-3 mb-4">Day to day, these are the tools I reach for:</p>
+            <div class="row justify-content-center row-cols-2 row-cols-md-3 row-cols-lg-5 mt-4 gy-4 tools-container" data-aos="fade-down" data-aos-delay="200">
+                <div class="col">
+                    <div class="tool">
+                        <img class="tool-image" src="/assets/images/tools/Xcode.svg" alt="Xcode" width="71" height="71" loading="lazy">
+                        <p class="tool-name">Xcode</p>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="tool">
+                        <img class="tool-image" src="/assets/images/tools/Git.svg" alt="Git" width="71" height="71" loading="lazy">
+                        <p class="tool-name">Git</p>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="tool">
+                        <img class="tool-image invert" src="/assets/images/tools/GitHub.svg" alt="GitHub" width="71" height="71" loading="lazy">
+                        <p class="tool-name">GitHub</p>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="tool">
+                        <img class="tool-image" src="/assets/images/tools/GitLab.svg" alt="GitLab CI/CD" width="71" height="71" loading="lazy">
+                        <p class="tool-name">GitLab CI/CD</p>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="tool">
+                        <img class="tool-image" src="/assets/images/tools/Jira.svg" alt="Jira" width="71" height="71" loading="lazy">
+                        <p class="tool-name">Jira</p>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="tool">
+                        <img class="tool-image" src="/assets/images/tools/SonarQube.svg" alt="SonarQube" width="71" height="71" loading="lazy">
+                        <p class="tool-name">SonarQube</p>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="tool">
+                        <img class="tool-image" src="/assets/images/tools/Postman.svg" alt="Postman" width="71" height="71" loading="lazy">
+                        <p class="tool-name">Postman</p>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="tool">
+                        <img class="tool-image" src="/assets/images/tools/VSCode.svg" alt="VS Code" width="71" height="71" loading="lazy">
+                        <p class="tool-name">VS Code</p>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="tool">
+                        <img class="tool-image" src="/assets/images/tools/Instruments.svg" alt="Instruments" width="71" height="71" loading="lazy">
+                        <p class="tool-name">Instruments</p>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="tool">
+                        <img class="tool-image" src="/assets/images/tools/XCTest.svg" alt="XCTest" width="71" height="71" loading="lazy">
+                        <p class="tool-name">XCTest</p>
+                    </div>
+                </div>
+            </div>
         </div>
-      </div>
-    </div>
-  </section>
+    </section>
 
-  <section id="skills" aria-labelledby="skills-h">
-    <div class="wrap">
-      <p class="eyebrow">Index 03 // Toolkit</p>
-      <h2 class="h2" id="skills-h">What I work with</h2>
-      <div class="skills-grid">
-      <div class="card skill reveal"><h3>Languages</h3><ul class="pills"><li class="pill pill-sm">Swift</li><li class="pill pill-sm">Objective-C</li><li class="pill pill-sm">SwiftUI</li><li class="pill pill-sm">Python</li><li class="pill pill-sm">JavaScript</li><li class="pill pill-sm">Go</li><li class="pill pill-sm">Dart</li></ul></div>
-      <div class="card skill reveal"><h3>Apple frameworks</h3><ul class="pills"><li class="pill pill-sm">UIKit</li><li class="pill pill-sm">SwiftUI</li><li class="pill pill-sm">Core Data</li><li class="pill pill-sm">Core Bluetooth</li><li class="pill pill-sm">Core Location</li><li class="pill pill-sm">AVFoundation</li><li class="pill pill-sm">WebKit</li><li class="pill pill-sm">WidgetKit</li><li class="pill pill-sm">watchOS</li><li class="pill pill-sm">CoreML</li></ul></div>
-      <div class="card skill reveal"><h3>System &amp; extensions</h3><ul class="pills"><li class="pill pill-sm">Network Extension</li><li class="pill pill-sm">Location Push Service Extension</li><li class="pill pill-sm">Authorization Plugin</li><li class="pill pill-sm">XPC</li><li class="pill pill-sm">LaunchDaemon</li><li class="pill pill-sm">App Extensions</li></ul></div>
-      <div class="card skill reveal"><h3>Enterprise</h3><ul class="pills"><li class="pill pill-sm">MDM</li><li class="pill pill-sm">MSAL</li><li class="pill pill-sm">Shared Device Mode</li><li class="pill pill-sm">Conditional Access</li><li class="pill pill-sm">SSO/IdP</li><li class="pill pill-sm">LAPS</li><li class="pill pill-sm">Kiosk mode</li></ul></div>
-      <div class="card skill reveal"><h3>Concurrency &amp; data</h3><ul class="pills"><li class="pill pill-sm">async/await</li><li class="pill pill-sm">actors</li><li class="pill pill-sm">GCD</li><li class="pill pill-sm">URLSession</li><li class="pill pill-sm">REST</li><li class="pill pill-sm">Keychain</li></ul></div>
-      <div class="card skill reveal"><h3>Delivery</h3><ul class="pills"><li class="pill pill-sm">Xcode</li><li class="pill pill-sm">XCTest</li><li class="pill pill-sm">Git</li><li class="pill pill-sm">GitLab CI/CD</li><li class="pill pill-sm">Code signing</li><li class="pill pill-sm">Notarization</li><li class="pill pill-sm">SonarQube</li><li class="pill pill-sm">Playwright</li><li class="pill pill-sm">Appium</li><li class="pill pill-sm">Jira</li><li class="pill pill-sm">Agile</li></ul></div>
-      </div>
-    </div>
-  </section>
+    <section id="projects">
+        <div class="container">
+            <h6 class="text-center"><span class="btn btn-sm theme-button theme-text">What I've done?</span></h6>
+            <h2 class="section-heading text-center">Projects</h2>
+            <div class="row justify-content-center mt-4 gy-4" data-aos="fade-up" data-aos-delay="200">
+                <div class="col-lg-4 col-md-6">
+                    <div class="card project-card">
+                        <div class="card-body">
+                            <div class="d-flex align-items-center">
+                                <div class="icon-col"><span class="icon-glyph"><i class="bi bi-laptop"></i></span></div>
+                                <div class="head-col">
+                                    <a href="https://www.42gears.com/downloads-page/past-releases/?product=suremdm&amp;platform=macos" class="card-title title" target="_blank" rel="noopener">SureMDM Agent for macOS</a>
+                                    <p class="stacks m-0">Authorization Plugin | XPC | LaunchDaemon</p>
+                                </div>
+                                <div class="go-col">
+                                    <a href="https://www.42gears.com/downloads-page/past-releases/?product=suremdm&amp;platform=macos" class="btn btn-sm primary-bg-btn rounded-5" target="_blank" rel="noopener">Visit <i class="bi bi-arrow-up-right-circle-fill"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="description-container">
+                            <p class="description">Enterprise Mac agent with OSLogin IdP sign-in, LAPS, PKG/DMG install jobs and Just-In-Time admin elevation.</p>
+                        </div>
+                        <div class="banner-container g0">
+                            <div class="overlay">
+                                <a href="https://www.42gears.com/downloads-page/past-releases/?product=suremdm&amp;platform=macos" class="btn" target="_blank" rel="noopener" aria-label="Visit SureMDM Agent for macOS"><i class="bi bi-arrow-up-right-circle-fill"></i></a>
+                            </div>
+                            <div class="banner-inner"><i class="bi bi-laptop"></i><span>SureMDM Agent for macOS</span></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="card project-card">
+                        <div class="card-body">
+                            <div class="d-flex align-items-center">
+                                <div class="icon-col"><span class="icon-glyph"><i class="bi bi-phone"></i></span></div>
+                                <div class="head-col">
+                                    <a href="https://apps.apple.com/in/app/suremdm-agent/id1147597377" class="card-title title" target="_blank" rel="noopener">SureMDM Agent for iOS</a>
+                                    <p class="stacks m-0">Swift | Network Extension | Core Location</p>
+                                </div>
+                                <div class="go-col">
+                                    <a href="https://apps.apple.com/in/app/suremdm-agent/id1147597377" class="btn btn-sm primary-bg-btn rounded-5" target="_blank" rel="noopener">Visit <i class="bi bi-arrow-up-right-circle-fill"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="description-container">
+                            <p class="description">Network Fence filtering, Location Push tracking, geofencing and MSAL Shared Device Mode.</p>
+                        </div>
+                        <div class="banner-container g1">
+                            <div class="overlay">
+                                <a href="https://apps.apple.com/in/app/suremdm-agent/id1147597377" class="btn" target="_blank" rel="noopener" aria-label="Visit SureMDM Agent for iOS"><i class="bi bi-arrow-up-right-circle-fill"></i></a>
+                            </div>
+                            <div class="banner-inner"><i class="bi bi-phone"></i><span>SureMDM Agent for iOS</span></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="card project-card">
+                        <div class="card-body">
+                            <div class="d-flex align-items-center">
+                                <div class="icon-col"><span class="icon-glyph"><i class="bi bi-globe2"></i></span></div>
+                                <div class="head-col">
+                                    <a href="https://apps.apple.com/in/app/surefox-kiosk-browser-lite/id670943898" class="card-title title" target="_blank" rel="noopener">SureFox Kiosk Browser</a>
+                                    <p class="stacks m-0">Swift | WebKit | MDM</p>
+                                </div>
+                                <div class="go-col">
+                                    <a href="https://apps.apple.com/in/app/surefox-kiosk-browser-lite/id670943898" class="btn btn-sm primary-bg-btn rounded-5" target="_blank" rel="noopener">Visit <i class="bi bi-arrow-up-right-circle-fill"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="description-container">
+                            <p class="description">Kiosk browser locked to admin-approved sites; led the Private Browser feature used by 100+ admins.</p>
+                        </div>
+                        <div class="banner-container g2">
+                            <div class="overlay">
+                                <a href="https://apps.apple.com/in/app/surefox-kiosk-browser-lite/id670943898" class="btn" target="_blank" rel="noopener" aria-label="Visit SureFox Kiosk Browser"><i class="bi bi-arrow-up-right-circle-fill"></i></a>
+                            </div>
+                            <div class="banner-inner"><i class="bi bi-globe2"></i><span>SureFox Kiosk Browser</span></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="card project-card">
+                        <div class="card-body">
+                            <div class="d-flex align-items-center">
+                                <div class="icon-col"><span class="icon-glyph"><i class="bi bi-play-btn"></i></span></div>
+                                <div class="head-col">
+                                    <a href="https://apps.apple.com/in/app/surevideo-kiosk-video-looper/id838146218" class="card-title title" target="_blank" rel="noopener">SureVideo Kiosk Video Looper</a>
+                                    <p class="stacks m-0">Swift | AVFoundation</p>
+                                </div>
+                                <div class="go-col">
+                                    <a href="https://apps.apple.com/in/app/surevideo-kiosk-video-looper/id838146218" class="btn btn-sm primary-bg-btn rounded-5" target="_blank" rel="noopener">Visit <i class="bi bi-arrow-up-right-circle-fill"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="description-container">
+                            <p class="description">Kiosk Mode for continuous, scheduled video playback.</p>
+                        </div>
+                        <div class="banner-container g3">
+                            <div class="overlay">
+                                <a href="https://apps.apple.com/in/app/surevideo-kiosk-video-looper/id838146218" class="btn" target="_blank" rel="noopener" aria-label="Visit SureVideo Kiosk Video Looper"><i class="bi bi-arrow-up-right-circle-fill"></i></a>
+                            </div>
+                            <div class="banner-inner"><i class="bi bi-play-btn"></i><span>SureVideo Kiosk Video Looper</span></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="card project-card">
+                        <div class="card-body">
+                            <div class="d-flex align-items-center">
+                                <div class="icon-col"><span class="icon-glyph"><i class="bi bi-bluetooth"></i></span></div>
+                                <div class="head-col">
+                                    <a href="https://apps.apple.com/in/app/sensairy-bluetooth-le-tpms/id1029444458" class="card-title title" target="_blank" rel="noopener">SensAiry — Bluetooth LE TPMS</a>
+                                    <p class="stacks m-0">Core Bluetooth | iBeacon | WidgetKit | watchOS</p>
+                                </div>
+                                <div class="go-col">
+                                    <a href="https://apps.apple.com/in/app/sensairy-bluetooth-le-tpms/id1029444458" class="btn btn-sm primary-bg-btn rounded-5" target="_blank" rel="noopener">Visit <i class="bi bi-arrow-up-right-circle-fill"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="description-container">
+                            <p class="description">Real-time tire pressure and temperature from BLE sensors, with a widget and Apple Watch app.</p>
+                        </div>
+                        <div class="banner-container g4">
+                            <div class="overlay">
+                                <a href="https://apps.apple.com/in/app/sensairy-bluetooth-le-tpms/id1029444458" class="btn" target="_blank" rel="noopener" aria-label="Visit SensAiry — Bluetooth LE TPMS"><i class="bi bi-arrow-up-right-circle-fill"></i></a>
+                            </div>
+                            <div class="banner-inner"><i class="bi bi-bluetooth"></i><span>SensAiry</span></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="card project-card">
+                        <div class="card-body">
+                            <div class="d-flex align-items-center">
+                                <div class="icon-col"><span class="icon-glyph"><i class="bi bi-sliders"></i></span></div>
+                                <div class="head-col">
+                                    <a href="https://apps.apple.com/in/app/song-meter-configurator/id1459516313" class="card-title title" target="_blank" rel="noopener">Song Meter Configurator</a>
+                                    <p class="stacks m-0">Core Bluetooth</p>
+                                </div>
+                                <div class="go-col">
+                                    <a href="https://apps.apple.com/in/app/song-meter-configurator/id1459516313" class="btn btn-sm primary-bg-btn rounded-5" target="_blank" rel="noopener">Visit <i class="bi bi-arrow-up-right-circle-fill"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="description-container">
+                            <p class="description">Pairs with field recorders and reads/writes their configuration over Bluetooth.</p>
+                        </div>
+                        <div class="banner-container g5">
+                            <div class="overlay">
+                                <a href="https://apps.apple.com/in/app/song-meter-configurator/id1459516313" class="btn" target="_blank" rel="noopener" aria-label="Visit Song Meter Configurator"><i class="bi bi-arrow-up-right-circle-fill"></i></a>
+                            </div>
+                            <div class="banner-inner"><i class="bi bi-sliders"></i><span>Song Meter Configurator</span></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="card project-card">
+                        <div class="card-body">
+                            <div class="d-flex align-items-center">
+                                <div class="icon-col"><span class="icon-glyph"><i class="bi bi-mic"></i></span></div>
+                                <div class="head-col">
+                                    <a href="https://apps.apple.com/in/app/echo-meter-touch-bat-detector/id693958125" class="card-title title" target="_blank" rel="noopener">Echo Meter Touch</a>
+                                    <p class="stacks m-0">AVFoundation</p>
+                                </div>
+                                <div class="go-col">
+                                    <a href="https://apps.apple.com/in/app/echo-meter-touch-bat-detector/id693958125" class="btn btn-sm primary-bg-btn rounded-5" target="_blank" rel="noopener">Visit <i class="bi bi-arrow-up-right-circle-fill"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="description-container">
+                            <p class="description">Bat-detector recording app: improvements and bug fixes.</p>
+                        </div>
+                        <div class="banner-container g6">
+                            <div class="overlay">
+                                <a href="https://apps.apple.com/in/app/echo-meter-touch-bat-detector/id693958125" class="btn" target="_blank" rel="noopener" aria-label="Visit Echo Meter Touch"><i class="bi bi-arrow-up-right-circle-fill"></i></a>
+                            </div>
+                            <div class="banner-inner"><i class="bi bi-mic"></i><span>Echo Meter Touch</span></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="card project-card">
+                        <div class="card-body">
+                            <div class="d-flex align-items-center">
+                                <div class="icon-col"><span class="icon-glyph"><i class="bi bi-box"></i></span></div>
+                                <div class="head-col">
+                                    <a href="https://spazious.com/" class="card-title title" target="_blank" rel="noopener">Spazious</a>
+                                    <p class="stacks m-0">Three.js | JavaScript</p>
+                                </div>
+                                <div class="go-col">
+                                    <a href="https://spazious.com/" class="btn btn-sm primary-bg-btn rounded-5" target="_blank" rel="noopener">Visit <i class="bi bi-arrow-up-right-circle-fill"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="description-container">
+                            <p class="description">3D virtual hall planner that places items using layout calculations.</p>
+                        </div>
+                        <div class="banner-container g7">
+                            <div class="overlay">
+                                <a href="https://spazious.com/" class="btn" target="_blank" rel="noopener" aria-label="Visit Spazious"><i class="bi bi-arrow-up-right-circle-fill"></i></a>
+                            </div>
+                            <div class="banner-inner"><i class="bi bi-box"></i><span>Spazious</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
 
-  <section class="contact" id="contact" aria-labelledby="contact-h">
-    <div class="wrap">
-      <h2 id="contact-h">Hiring an iOS or macOS engineer?</h2>
-      <p>I'm open to senior iOS &amp; macOS roles in Bengaluru or remote, and I reply to every message. Reach me at <a class="inline" href="mailto:moorthiguru786@gmail.com">moorthiguru786@gmail.com</a>, on <a class="inline" href="https://www.linkedin.com/in/gurumoorthi-c" target="_blank" rel="noopener">LinkedIn</a>, or grab my résumé.</p>
-      <div class="actions">
-        <a class="btn btn-yellow" href="mailto:moorthiguru786@gmail.com?subject=iOS%20role%20opportunity">Start a Conversation</a>
-        <a class="btn btn-white" href="/Gurumoorthi_Chinnadurai_Resume.pdf" download>Download Résumé (PDF)</a>
-      </div>
-    </div>
-  </section>
-</main>
+    <section id="experience">
+        <div class="container">
+            <h6 class="text-center"><span class="btn btn-sm theme-button theme-text">Where I've worked</span></h6>
+            <h2 class="section-heading text-center">Experience</h2>
+            <div class="row justify-content-center gy-4 mt-3" data-aos="fade-up" data-aos-delay="200">
+                <div class="col-lg-6">
+                    <div class="exp-card">
+                        <h3 class="company">42Gears Mobility Systems</h3>
+                        <p class="role">Senior Software Engineer (iOS &amp; macOS)</p>
+                        <span class="dates">Sep 2022 – Present</span>
+                        <p class="award"><i class="bi bi-trophy-fill"></i>Zing Award, Sep 2023</p>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="exp-card">
+                        <h3 class="company">Tymtix Technologies</h3>
+                        <p class="role">iOS Developer</p>
+                        <span class="dates">May 2019 – Aug 2022</span>
+                        <p class="award"><i class="bi bi-trophy-fill"></i>All-Rounder Award, 2021</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
 
-<footer>
-  <div class="wrap">
-    <span>Gurumoorthi Chinnadurai · Bengaluru, India</span>
-    <nav aria-label="Footer">
-      <a href="/Gurumoorthi_Chinnadurai_Resume.pdf" target="_blank" rel="noopener">Résumé</a>
-      <a href="https://www.linkedin.com/in/gurumoorthi-c" target="_blank" rel="noopener">LinkedIn</a>
-      <a href="https://github.com/Gurumoorthi-Dev" target="_blank" rel="noopener">GitHub</a>
-    </nav>
-    <span>© <span id="year">2026</span></span>
-  </div>
-</footer>
-<script src="/script.js" defer></script>
+    <section id="contact">
+        <div class="container">
+            <h6 class="text-center"><span class="btn btn-sm theme-button theme-text">What's next!</span></h6>
+            <h2 class="section-heading text-center">Get In Touch</h2>
+            <p class="text-center muted-text mt-3 mb-4">Open to senior iOS &amp; macOS roles in Bengaluru, Chennai, Hyderabad, Pune or remote.</p>
+            <div class="row justify-content-center" data-aos="fade-down" data-aos-delay="300">
+                <div class="col-lg-8">
+                    <div class="contact-box">
+                        <ul class="info">
+                            <li><i class="bi bi-envelope"></i><a href="mailto:moorthiguru786@gmail.com">moorthiguru786@gmail.com</a></li>
+                            <li><i class="bi bi-linkedin"></i><a href="https://www.linkedin.com/in/gurumoorthi-c" target="_blank" rel="noopener">linkedin.com/in/gurumoorthi-c</a></li>
+                            <li><i class="bi bi-geo-alt"></i>Bengaluru, India</li>
+                        </ul>
+                        <a href="mailto:moorthiguru786@gmail.com?subject=iOS%20role%20opportunity" class="btn primary-bg-btn"><i class="bi bi-envelope"></i> Email Me <i class="bi bi-arrow-up-right"></i></a>
+                        <a href="https://www.linkedin.com/in/gurumoorthi-c" target="_blank" rel="noopener" class="btn btn-light secondary-bg-btn"><i class="bi bi-linkedin"></i> Connect on LinkedIn</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    </main>
+
+    <footer id="footer">
+        <div class="container">
+            <p class="text-center copyright-text">© 2026 <span>Gurumoorthi Chinnadurai</span></p>
+            <p class="credit">Design based on the open-source portfolio by <a href="https://github.com/itsvijaysingh/My-Portfolio" target="_blank" rel="noopener">Vijay Singh</a></p>
+        </div>
+    </footer>
+
+    <button class="btn" id="backToTopButton" onclick="scrollToTop()" aria-label="Back to top" style="display: none;">
+        <i class="bi bi-arrow-up-square" style="font-size:20px"></i>
+    </button>
+
+    <script src="/assets/js/aos.js" defer></script>
+    <script src="/assets/js/bootstrap.min.js" defer></script>
+    <script src="/assets/js/script.js" defer></script>
 </body>
 </html>
